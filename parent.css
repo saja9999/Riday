@@ -1,0 +1,365 @@
+*{
+    box-sizing: border-box;
+}
+body {
+    background-color: #f3f4f6;
+    font-family: Arial;
+    direction: rtl;
+}
+.card {
+    width: 420px;
+    background-color: #e9e9e9;
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+h1 {
+    color: #3B82F6;
+    margin-bottom: 25px;
+}
+.user-type {
+    margin-bottom: 25px;
+}
+/* حقل التبديل*/
+.user-type button {
+    width: 150px;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 20px;
+    margin: 5px;
+}
+.user-type button img {         
+  height: 35px;
+  width: auto;
+  margin-right: 20px;
+  vertical-align: middle;
+}
+.parent {
+    background-color: #3B82F6;
+    color: white;
+    text-align: right;
+    border: none;
+}
+.parent:hover {
+    background-color: #1f57b1;
+}
+.driver {
+    background-color: #FFCF7D;
+    color: white;
+    text-align: right;
+    border: none;
+}
+.driver:hover {
+    background-color: #F59E0B;
+}
+.parent.active {
+    border: 3px solid #1C116E;
+}
+
+.driver.active {
+    border: 3px solid #bb6809;
+}
+/* الحقول */
+.input-box{
+    position: relative;
+    margin-bottom: 15px;
+}
+.input-box input{
+    width: 100%;
+    padding: 12px 45px 12px 12px; /* مسافة لليمين   */
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #f7f7f7;
+    font-size: 14px;
+}
+.input-box select {/*قائمه الابناء*/
+    width: 100%;
+    padding: 12px 45px 12px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #f7f7f7;
+    color: #737477;
+    font-size: 14px;
+    appearance: none;
+}
+.input-box i{
+    position: absolute;
+    right: 15px;   /* مكان الأيقونة */
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6d6e70; 
+    font-size: 14px;
+}
+.create-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #3B82F6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+.create-btn:hover {
+    background-color: #3c66bb;
+}
+/* اللوقو */
+.logo-container{
+  text-align:center;
+  margin-bottom:15px;
+}
+.logo{
+  width:120px;
+}
+/* الفورم */
+.login-form{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+/* زر انشاء الحساب */
+.signup-link{
+  text-align:center;
+  text-decoration:none;
+  color:#598be9;
+  font-size:14px;
+}
+/* =========================================
+   1. الإعدادات الأساسية والألوان (Variables)
+========================================= */
+:root { 
+    --blue: #3B82F6; 
+    --dark-blue: #1C116E;
+    --green: #3FAE6A; 
+    --red: #FF5D4C; 
+    --yellow: #FFBD2E;
+    --gray: #B9B7B7; 
+    --bg-light: #FDF3E7;
+    --bg-gray: #f3f4f6;
+}
+
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+    font-family: 'Cairo', 'Arial', sans-serif; 
+}
+
+body { 
+    background: var(--bg-gray); 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
+    padding: 20px; 
+    direction: rtl; 
+}
+
+/* =========================================
+   2. التنسيقات المشتركة (البطاقات والأزرار)
+========================================= */
+.card { 
+    width: 100%;
+    max-width: 420px; 
+    background: #fff; 
+    margin: 20px auto; 
+    padding: 30px 25px; 
+    border-radius: 12px; 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1); 
+    text-align: center; 
+}
+
+h1, h2 { color: var(--blue); margin-bottom: 20px; }
+p { color: #666; }
+
+button { 
+    border: none; 
+    border-radius: 6px; 
+    cursor: pointer; 
+    font-weight: bold; 
+    transition: all 0.3s ease;
+}
+/* تنسيق صفحة دانه */
+
+.D-page,
+.D-page *{
+    box-sizing:border-box;
+}
+
+.D-page{
+    margin:0 !important;
+    padding:20px !important;
+    direction:rtl;
+    font-family:'Cairo',Arial,sans-serif;
+    background:#eef4ff;
+    display:block !important;
+    width:100% !important;
+    min-height:100vh;
+}
+
+.D-page .D-header,
+.D-page .D-card{
+    width:100%;
+    max-width:1100px;
+    margin:0 auto 20px;
+    display:block;
+}
+
+.D-page .D-header{
+    background:#0d6efd;
+    color:#fff;
+    padding:14px 18px;
+    border-radius:18px;
+    display:flex !important;
+    justify-content:space-between;
+    align-items:center;
+    direction:ltr;
+}
+
+.D-page .D-logout-btn{
+    text-decoration:none;
+    background:#fff;
+    color:#222;
+    padding:10px 18px;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:700;
+    display:inline-block;
+}
+
+.D-page .D-logout-btn:hover{
+    background:#f3f3f3;
+}
+
+.D-page .D-header-right{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:16px;
+    font-weight:700;
+    direction:rtl;
+    color:#fff;
+}
+
+.D-page .D-header-right i{
+    font-size:32px;
+    color:#fff;
+}
+
+.D-page .D-card{
+    background:#fff;
+    border-radius:16px;
+    padding:20px;
+    box-shadow:0 6px 16px rgba(0,0,0,.08);
+}
+
+.D-page .D-student-title{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+    margin-bottom:16px;
+    font-size:24px;
+    font-weight:800;
+    color:#1e3a8a;
+}
+
+.D-page .D-section{
+    background:#f9fbff;
+    border:1px solid #e6edf8;
+    border-radius:14px;
+    padding:16px;
+    margin-bottom:14px;
+}
+
+.D-page .D-section h3{
+    margin:0 0 14px;
+    text-align:center;
+    font-size:18px;
+    font-weight:800;
+}
+
+.D-page .D-buttons{
+    display:flex;
+    gap:12px;
+}
+
+.D-page .D-btn{
+    flex:1;
+    border:none;
+    border-radius:12px;
+    padding:13px 10px;
+    color:#fff;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.D-page .D-present{background:#34c759}
+.D-page .D-absent{background:#ef4444}
+.D-page .D-active{outline:3px solid #111827;outline-offset:2px}
+
+.D-page .D-saved-status{
+    margin-top:12px;
+    padding:10px;
+    text-align:center;
+    font-size:14px;
+    font-weight:700;
+    color:#1e3a8a;
+    background:#eef5ff;
+    border-radius:10px;
+}
+
+.D-page .D-bus-section,
+.D-page .D-driver-info{
+    text-align:center;
+}
+
+.D-page .D-bus-status{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+    flex-wrap:wrap;
+    font-size:24px;
+    font-weight:800;
+}
+
+.D-page .D-bus-status i,
+.D-page .D-student-title i,
+.D-page .D-driver-info i{
+    color:#3B82F6;
+}
+
+.D-page .D-on-road{color:#d4a100}
+.D-page .D-arrived{color:#22a559}
+.D-page .D-not-updated{color:#6b7280}
+
+.D-page .D-driver-info{
+    line-height:2;
+    font-size:16px;
+    font-weight:700;
+    color:#374151;
+}
+
+.D-page .D-bus-update-time{
+    margin-top:10px;
+    text-align:center;
+    font-size:14px;
+    color:#6b7280;
+    font-weight:600;
+}
+
+@media (max-width:600px){
+    .D-page{padding:10px !important}
+    .D-page .D-header{padding:12px;border-radius:14px}
+    .D-page .D-header-right{font-size:13px;gap:8px}
+    .D-page .D-header-right i{font-size:24px}
+    .D-page .D-logout-btn{font-size:13px;padding:8px 14px}
+    .D-page .D-card{padding:14px}
+    .D-page .D-student-title{font-size:20px}
+    .D-page .D-buttons{flex-direction:column}
+    .D-page .D-btn{width:100%}
+}

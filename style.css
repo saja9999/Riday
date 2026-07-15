@@ -1,0 +1,147 @@
+/* =========================================
+   1. الإعدادات الأساسية والألوان (Variables)
+========================================= */
+:root { 
+    --blue: #3B82F6; 
+    --dark-blue: #1C116E;
+    --green: #3FAE6A; 
+    --red: #FF5D4C; 
+    --yellow: #FFBD2E;
+    --gray: #B9B7B7; 
+    --bg-light: #FDF3E7;
+    --bg-gray: #f3f4f6;
+}
+
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+    font-family: 'Cairo', 'Arial', sans-serif; 
+}
+
+body { 
+    background: var(--bg-gray); 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
+    padding: 20px; 
+    direction: rtl; 
+}
+
+/* =========================================
+   2. التنسيقات المشتركة (البطاقات والأزرار)
+========================================= */
+.card { 
+    width: 100%;
+    max-width: 420px; 
+    background: #fff; 
+    margin: 20px auto; 
+    padding: 30px 25px; 
+    border-radius: 12px; 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1); 
+    text-align: center; 
+}
+
+h1, h2 { color: var(--blue); margin-bottom: 20px; }
+p { color: #666; }
+
+button { 
+    border: none; 
+    border-radius: 6px; 
+    cursor: pointer; 
+    font-weight: bold; 
+    transition: all 0.3s ease;
+}
+
+/* =========================================
+   3. تنسيقات صفحة الدخول (تسجيل الدقيق)
+========================================= */
+.user-type { margin-bottom: 25px; display: flex; justify-content: center; gap: 10px; }
+.user-type button { width: 150px; padding: 10px; font-size: 18px; display: flex; align-items: center; justify-content: center; }
+.user-type button img { height: 30px; margin-left: 10px; }
+
+.parent { background: var(--blue); color: white; }
+.parent:hover { background: #1f57b1; }
+.parent.active { border: 3px solid var(--dark-blue); }
+
+.driver { background: #FFCF7D; color: white; }
+.driver:hover { background: #F59E0B; }
+.driver.active { border: 3px solid #bb6809; }
+
+/* الحقول المدخلة */
+.input-box { position: relative; margin-bottom: 15px; }
+.input-box input, .input-box select { 
+    width: 100%; padding: 12px 45px 12px 12px; 
+    border: 1px solid #ccc; border-radius: 6px; 
+    background: #f7f7f7; font-size: 14px; outline: none;
+}
+.input-box i { position: absolute; right: 15px; top: 50%; transform: translateY(-50%); color: #6d6e70; }
+
+.create-btn { width: 100%; padding: 12px; background: var(--blue); color: white; font-size: 18px; border-radius: 8px; }
+.create-btn:hover { background: #3c66bb; }
+
+/* =========================================
+   4. تنسيقات تطبيق السائق (الواجهة الرئيسية)
+========================================= */
+.app-window { 
+    background: #E9EAEB; width: 100%; max-width: 800px; 
+    height: 90vh; border-radius: 12px; display: flex; 
+    flex-direction: column; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1); 
+}
+
+.mac-controls { padding: 10px 15px; display: flex; gap: 8px; direction: ltr; }
+.mac-dot { width: 12px; height: 12px; border-radius: 50%; }
+
+
+
+
+
+
+
+    
+
+
+
+
+.main-header { background: var(--blue); padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; color: white;direction: ltr; }
+.user-info { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: bold;direction: ltr; }
+.user-avatar { font-size: 35px; color: #C2D6F9;direction: rtl; }
+.logout-btn{
+    text-decoration:none;
+    background:#fff;
+    color:#222;
+    padding:10px 18px;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:700;
+    display:inline-block;
+}
+
+.logout-btn:hover{
+    background:#f3f3f3;
+}
+
+.status-actions, .footer-stats { display: flex; padding: 20px; gap: 20px; }
+.stat-box { flex: 1; padding: 12px; border-radius: 8px; font-size: 18px; text-align: center; font-weight: bold; background: white; }.status-btn { flex: 1; padding: 12px; border-radius: 8px; font-size: 18px; color: #666; background: #D1D5DB; }
+.btn-on-way.active { background: var(--blue); color: white; } 
+.btn-arrived.active { background: var(--green); color: white; }
+/* قائمة الطلاب */
+.students-list { padding: 0 20px 20px; display: flex; flex-direction: column; gap: 10px; overflow-y: auto; flex: 1; }
+.student-row { background: white; padding: 12px 20px; border-radius: 8px; display: flex; align-items: center; position: relative; }
+.student-details { display: flex; align-items: center; gap: 12px; font-weight: bold; cursor: pointer; font-size: 18px; }
+.board-action { margin-right: auto; }
+.board-btn { padding: 8px 20px; width: 120px; color: white; border-radius: 6px; }
+.btn-boarded { background: var(--green); } 
+.btn-not-boarded { background: var(--red); }
+
+/* حالات الحضور (Tags) */
+.status-tag { display: flex; justify-content: center; align-items: center; width: 100px; padding: 5px; border-radius: 6px; gap: 8px; font-weight: bold; font-size: 14px; }
+.status-tag .dot { width: 10px; height: 10px; border-radius: 50%; }
+.tag-present { background: #FFFB86; color: #555; } 
+.tag-present .dot { background: var(--yellow); }
+.tag-absent { background: #CACACA; color: #555; } 
+.tag-absent .dot { background: #6D6969; }
+
+/* النوافذ المنبثقة */
+.popup-card { display: none; position: absolute; top: 45px; right: 10%; background: white; border-radius: 8px; padding: 15px; width: 220px; z-index: 10; border: 1px solid var(--gray); box-shadow: 0 4px 15px rgba(0,0,0,0.1); }

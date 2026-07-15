@@ -1,0 +1,109 @@
+
+/* إعداد عام */
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family: Arial;
+  background:#E9EAEB;
+}
+
+/* توسيط الكرت */
+.login-page{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* كرت تسجيل الدخول */
+.login-card{
+  width:350px;
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  border:2px solid #1C116E;
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* اللوقو */
+.logo-container{
+  text-align:center;
+  margin-bottom:15px;
+}
+
+.logo{
+  width:120px;
+}
+
+/* الخط */
+.divider{
+  border:none;
+  height:2px;
+  background:#B3D0FF;
+  margin-bottom:20px;
+}
+
+/* الفورم */
+.login-form{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+
+/* حاوية الحقل */
+.input-wrap{
+  position:relative;
+}
+
+/* الحقول */
+.login-input{
+  width:100%;
+  height:44px;
+  padding:0 14px 0 46px;   /* يسار للأيقونة */
+  border:1px solid #B9B7B7;
+  border-radius:6px;
+  font-size:14px;
+  outline:none;
+  background:#f9f9f9;
+}
+
+.login-input:focus{
+  border-color:#3B82F6;
+}
+
+/* الأيقونات يسار */
+.input-icon{
+  position:absolute;
+  left:14px;
+  top:50%;
+  transform:translateY(-50%);
+  color:#000;
+  font-size:16px;
+}
+
+/* زر الدخول */
+.login-button{
+  height:46px;
+  background:#3B82F6;
+  color:white;
+  border:none;
+  border-radius:6px;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.login-button:hover{
+  background:#2563eb;
+}
+
+/* رابط */
+.signup-link{
+  text-align:center;
+  text-decoration:none;
+  color:#6a59e9;
+  font-size:14px;
+}
